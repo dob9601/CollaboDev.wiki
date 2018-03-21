@@ -1,1 +1,1 @@
-CollaboDev is licensed under the MIT License and was originally created by   Daniel O'Brien
+CollaboDev is licensed under the [MIT License](https://opensource.org/licenses/MIT) and was originally created by [Daniel O'Brien](https://github.com/dob9601/)
