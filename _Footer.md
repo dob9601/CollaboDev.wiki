@@ -1,0 +1,1 @@
+CollaboDev is licensed under the MIT License and was originally created by   Daniel O'Brien
